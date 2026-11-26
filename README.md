@@ -1,5 +1,12 @@
 # React + Vite
 
+## Test Credentials
+
+**Email:** `archit.naman7@gmail.com`  
+**Password:** `Archit@746`
+
+---
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
